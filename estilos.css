@@ -143,6 +143,8 @@ svg { display: block; width: 1.125rem; height: 1.125rem; flex: none; }
 .tone-green { --tone: #dbeedb; }
 .tone-purple { --tone: #eae3f9; }
 .tone-sand { --tone: #f0e4d2; }
+.tone-mint { --tone: #d9eee9; }
+.tone-rose { --tone: #f1dce6; }
 .topic-card {
   position: relative;
   display: flex;

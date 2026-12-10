@@ -2,11 +2,11 @@
 
 [Abra o site no GitHub Pages](https://gmbueno.github.io/startup-em-campo/).
 
-Simulados de múltipla escolha e flashcards em português para praticar decisões de startup. São 50 perguntas e 50 flashcards em seis trilhas, com sessões de cinco itens ou da trilha inteira. O progresso e a fila de revisão ficam no navegador.
+Simulados de múltipla escolha e flashcards em português para praticar decisões de startup. São 100 perguntas e 100 flashcards em oito trilhas, com sessões de cinco itens ou da trilha inteira. O progresso e a fila de revisão ficam no navegador.
 
 ## Conteúdo
 
-Os exercícios são originais e usam situações fictícias. As explicações apontam para os [ensaios de Paul Graham](https://paulgraham.com/articles.html), as [aulas da Startup School](https://www.ycombinator.com/blog/startup-school-videos) e a [biblioteca da Y Combinator](https://www.ycombinator.com/library/). O [catálogo de fontes](https://gmbueno.github.io/startup-em-campo/#fontes) apresenta os 18 materiais usados. Este é um projeto independente.
+Os exercícios são originais e usam situações fictícias. As explicações apontam para os [ensaios de Paul Graham](https://paulgraham.com/articles.html), as [aulas da Startup School](https://www.ycombinator.com/blog/startup-school-videos) e outros textos da [Y Combinator](https://www.ycombinator.com/library/). O [catálogo de fontes](https://gmbueno.github.io/startup-em-campo/#fontes) apresenta os 34 materiais usados. Este é um projeto independente.
 
 ## Rodar localmente
 

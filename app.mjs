@@ -12,6 +12,8 @@ const paths = {
   tag: '<path d="M3 4h8l10 10-7 7L3 10V4Zm4 4h.01"/>',
   chart: '<path d="M3 4v16h18M7 15l5-5 4 2 5-6m-4 0h4v4"/>',
   team: '<circle cx="9" cy="8" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 5a3 3 0 1 1 0 6m2 3a4 4 0 0 1 3 4v2"/>',
+  coins: '<ellipse cx="10" cy="6" rx="6" ry="3"/><path d="M4 6v8c0 1.7 2.7 3 6 3m-6-7c0 1.7 2.7 3 6 3m6-7v4"/><circle cx="16.5" cy="16.5" r="4.5"/>',
+  compass: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/>',
   quiz: '<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/>',
   cards: '<rect x="7" y="6" width="12" height="14" rx="2"/><path d="M4 16V6a3 3 0 0 1 3-3h9m-5 8h4m-4 4h4"/>',
   shuffle: '<path d="M3 7h2c5 0 6 10 11 10h4m-4-4 4 4-4 4M3 17h2c2 0 3-2 4-4m4-3c1-2 2-3 4-3h3m-4-4 4 4-4 4"/>',
@@ -350,7 +352,7 @@ function renderSources() {
   document.title = "Fontes e créditos · Startup em Campo";
   const sourceGroups = [
     { label: "Ensaios de Paul Graham", ids: Object.keys(sources).filter(id => sources[id].author === "Paul Graham") },
-    { label: "Startup School e biblioteca da Y Combinator", ids: Object.keys(sources).filter(id => sources[id].author !== "Paul Graham") },
+    { label: "Startup School e outros materiais da Y Combinator", ids: Object.keys(sources).filter(id => sources[id].author !== "Paul Graham") },
   ];
   screen.innerHTML = `<section class="subpage">
     <a class="back-link" href="#trilhas">${icon("left")} Trilhas</a>
