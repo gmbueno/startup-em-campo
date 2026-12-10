@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f1">
+  <meta name="description" content="Pratique decisões de startup em simulados rápidos e flashcards inspirados nos ensaios de Paul Graham e na Startup School da Y Combinator.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Startup em Campo">
+  <meta property="og:description" content="Simulados e flashcards para quem está construindo uma startup.">
+  <meta property="og:image" content="https://gmbueno.github.io/startup-em-campo/assets/voo.webp">
+  <title>Startup em Campo · Simulados e flashcards</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./estilos.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap navbar">
+      <a class="brand" href="#inicio" aria-label="Startup em Campo, início">
+        <span class="brand-mark" data-icon="plane" aria-hidden="true"></span>
+        <span>startup<span class="brand-accent"> em campo</span><span class="brand-dot">.</span></span>
+      </a>
+      <nav aria-label="Principal">
+        <a class="nav-link" href="#trilhas">Trilhas</a>
+        <a class="nav-link nav-sources" href="#fontes">Fontes</a>
+        <a class="nav-link nav-progress" href="#progresso"><span data-icon="chart" aria-hidden="true"></span> <span>Meu progresso</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="wrap" tabindex="-1">
+    <div id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-body">
+          <p class="eyebrow hero-kicker"><span aria-hidden="true"></span> Prática para fundadores</p>
+          <h1 id="hero-title">Treine seu<br class="hero-break"> instinto de <em>founder.</em></h1>
+          <p class="hero-description">Encare decisões reais de startup em simulados rápidos e flashcards, com ideias de Paul Graham e da Startup School da Y Combinator.</p>
+          <div class="hero-actions">
+            <button type="button" class="button button-primary" id="quick-start">Começar simulado <span data-icon="arrow" aria-hidden="true"></span></button>
+            <a href="#trilhas" class="button button-hero-text">Explorar trilhas <span data-icon="down" aria-hidden="true"></span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="./assets/voo.webp" alt="" width="1000" height="750" fetchpriority="high"></div>
+      </section>
+      <section id="trilhas" class="tracks" aria-labelledby="tracks-title">
+        <div class="tracks-header">
+          <div>
+            <h2 id="tracks-title" tabindex="-1">Escolha uma trilha<span class="accent">.</span></h2>
+            <p id="mode-description">Responda a casos práticos e confira a explicação na hora.</p>
+          </div>
+          <div class="mode-switch" role="group" aria-label="Modo de estudo">
+            <button type="button" class="mode-button" data-mode="quiz" aria-pressed="true"><span data-icon="quiz" aria-hidden="true"></span> Simulado</button>
+            <button type="button" class="mode-button" data-mode="cards" aria-pressed="false"><span data-icon="cards" aria-hidden="true"></span> Flashcards</button>
+          </div>
+        </div>
+        <div class="topic-grid" id="topic-grid"></div>
+        <div class="mix-row">
+          <button type="button" class="button button-outline" id="mixed-start"><span data-icon="shuffle" aria-hidden="true"></span> Misturar trilhas</button>
+          <div class="session-size" role="group" aria-label="Tamanho da sessão">
+            <button type="button" data-size="5" aria-pressed="true">5 por sessão</button>
+            <button type="button" data-size="all" aria-pressed="false">Todos</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="screen" hidden></div>
+    <noscript><p class="notice">Ative o JavaScript no navegador para responder aos simulados e virar os flashcards.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Startup em Campo <span aria-hidden="true">·</span> Projeto independente</p>
+      <div><a href="#fontes">Fontes e créditos</a><a href="https://github.com/gmbueno/startup-em-campo" target="_blank" rel="noopener">GitHub <span data-icon="external" aria-hidden="true"></span></a></div>
+    </div>
+  </footer>
+</body>
+</html>
