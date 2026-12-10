@@ -211,7 +211,7 @@ function sourceLink(sourceId) {
   const source = sources[sourceId];
   return `<a class="source-link" href="${source.url}" target="_blank" rel="noopener">
     <span>${source.title} <span class="source-author">· ${source.author}</span></span>${icon("external")}
-  </a>`;
+  </a>${source.moment ? `<small class="source-moment">${source.moment}</small>` : ""}`;
 }
 
 function renderStudy() {
@@ -358,9 +358,7 @@ function renderSources() {
     <p class="page-description">Os cenários, as perguntas e os flashcards são exercícios originais em português. Cada explicação indica o ensaio, a aula ou o guia que inspirou o exercício.</p>
     <div class="sources-grid">
       ${sourceGroups.map(group => `<section class="source-group"><h2>${group.label}</h2>
-        <ul>${group.ids.map(id => `<li>${sourceLink(id)}
-          ${sources[id].moment ? `<small>${sources[id].moment}</small>` : ""}
-        </li>`).join("")}</ul></section>`).join("")}
+        <ul>${group.ids.map(id => `<li>${sourceLink(id)}</li>`).join("")}</ul></section>`).join("")}
     </div>
   </section>`;
 }
